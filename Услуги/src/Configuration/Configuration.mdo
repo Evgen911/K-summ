@@ -53,6 +53,7 @@
   <commonPictures>CommonPicture.УчетМатериалов</commonPictures>
   <catalogs>Catalog.Клиенты</catalogs>
   <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.Отделы</catalogs>
   <catalogs>Catalog.Сотрудники</catalogs>
   <dataProcessors>DataProcessor.Обработка</dataProcessors>
 </mdclass:Configuration>
